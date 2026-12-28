@@ -8,7 +8,7 @@
   <a href="references/images/08-parted-sea.jpg"><img src="references/images/08-parted-sea.jpg" width="32%" alt="The ocean split in two, seen from above, with a stony path between the water walls"></a>
 </p>
 
-[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
+[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
 
 ## What this repository does
 
@@ -70,6 +70,29 @@ One word at a time, shown as it is spoken.
 Each number is an expression you can pick in the code.
 
 </details>
+
+## Ten animation styles
+
+The [animation styles guide (PDF)](references/SoovWrld-Blender-Animation-Styles.pdf) names the looks of ten SoovWrld films. Each page has pictures, exact colors, lens and Blender settings, and a line you can copy to ask for that look.
+
+<a href="references/SoovWrld-Blender-Animation-Styles.pdf"><img src="references/images/animation-styles.jpg" width="100%" alt="Cover of the styles guide with one frame from each of the ten styles"></a>
+
+| Style | Best for | The look |
+| --- | --- | --- |
+| **Midnight Inkline** | Racing, comedy, vehicles | Ink outlines, glossy paint, pink and cyan edge light |
+| **Clockwork Cel** | Big fights and power clashes | Drawn anime effects, clock dials, teal time freeze |
+| **Golden Insomnia** | Dreams, mystery, awe | Black and gold sky of blinking eyes, white floor |
+| **Frame Breaker** | Fourth-wall ideas, strong hooks | Sunset city where captions and the progress bar are solid |
+| **Candy Colossus** | Boss fights with heart | Tiny hero, giant cute boss, one sky color per chapter |
+| **Paper Ticket Pop** | Comedy with a silly power | Sunny toy town, gold only on the power |
+| **Toybox Whiteout** | Rescues, wholesome twists | Bright toy worlds that dissolve into white |
+| **Bloodmoon Raid** | Epic raids and villains | Red moon, black mirror floor, game health bars |
+| **Petalfire** | Emotional stories, fire powers | Cold moonlight, glowing paper flowers, body fire |
+| **Runelight** | Magic systems, end of the world | Glowing rune circles, violet lightning, wire clockwork |
+
+**What's in this repository:** the guide describes the looks. The scenes and code of these ten films aren't included, so you or your AI build a look on top of the *Ember Tide* kit. Nine of the films grew from *Ember Tide*. Midnight Inkline was made with a separate Blender setup, so it takes the most new work.
+
+To use one, name it with your story: *"Make this in the Petalfire style."*
 
 ## Setup
 
@@ -166,6 +189,7 @@ The video is silent because no audio is included. [`SKILL.md`](SKILL.md) covers 
 SKILL.md                  Instructions the AI follows
 references/
   style-guide.md          Colors, water, effects, camera, acting and checklist
+  SoovWrld-Blender-Animation-Styles.pdf  Ten named looks with colors and settings
   images/                 1080 x 1920 frames and the expression sheet
 kit/
   set.blend               Characters and world

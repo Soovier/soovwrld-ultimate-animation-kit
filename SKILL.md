@@ -9,6 +9,8 @@ Turn a story idea into a finished vertical short. `kit/` is a complete, working 
 
 Read [references/style-guide.md](references/style-guide.md) before planning, and look at the pictures in `references/images/`. It holds the colors, water recipe, acting rules, lens choices and quality checklist.
 
+If the user names a style (Midnight Inkline, Clockwork Cel, Golden Insomnia, Frame Breaker, Candy Colossus, Paper Ticket Pop, Toybox Whiteout, Bloodmoon Raid, Petalfire or Runelight) or wants a different look, read its page in [references/SoovWrld-Blender-Animation-Styles.pdf](references/SoovWrld-Blender-Animation-Styles.pdf) for colors, lens, samples and signature effects. Those films' scenes and code are not in this kit: build the look in a copy of `kit/`, and tell the user what is new work.
+
 ## Set up
 
 1. Copy `kit/` to a new project folder and work in the copy, so the original stays as a reference.
