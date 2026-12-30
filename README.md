@@ -8,7 +8,7 @@
   <a href="references/images/08-parted-sea.jpg"><img src="references/images/08-parted-sea.jpg" width="32%" alt="The ocean split in two, seen from above, with a stony path between the water walls"></a>
 </p>
 
-[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
+[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [Castaway Ink](#castaway-ink-new) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
 
 ## What this repository does
 
@@ -93,6 +93,36 @@ The [animation styles guide (PDF)](references/SoovWrld-Blender-Animation-Styles.
 **What's in this repository:** the guide describes the looks. The scenes and code of these ten films aren't included, so you or your AI build a look on top of the *Ember Tide* kit. Nine of the films grew from *Ember Tide*. Midnight Inkline was made with a separate Blender setup, so it takes the most new work.
 
 To use one, name it with your story: *"Make this in the Petalfire style."*
+
+## Castaway Ink (new)
+
+**3D that looks hand-drawn, with everything included.** Two flat tones, a bold ink line on the characters, one color family per scene and one thing that glows. Built for "what if you were stuck there for years" stories, and inspired by the look of Miko's "What If" films ([@MikoIf](https://www.youtube.com/@MikoIf)). All models, scenes and code are original, and Miko isn't involved.
+
+<a href="references/castaway-ink.md"><img src="references/images/castaway-ink.jpg" width="100%" alt="Six Castaway Ink frames, the look built up in five layers, and one shot in seven color families"></a>
+
+**What you get:** a rigged hero with 16 eyes and 15 mouths, a giant scorpion, a tentacle, a crab, four sets, seven color families, and 16 shots you can render today.
+
+**Start here:** the [Castaway Ink guide](references/castaway-ink.md) explains the look, the story recipe and the prompts to copy.
+
+With an AI, name the style and give it three things:
+
+```text
+/soovwrld-ultimate-animation-kit Use the Castaway Ink style.
+My hero: a pizza guy
+The place nobody comes back from: inside a volcano
+The number: 5 years
+Make one 20-second scene. Show me test pictures before you render the rest.
+```
+
+Without an AI, open a terminal in `kit/castaway_ink`:
+
+```text
+blender -b --python-exit-code 1 -P scenes.py -- stills floor_giant 78
+blender -b --python-exit-code 1 -P scenes.py -- final floor_giant
+python finish.py scene.mp4 render/final/floor_giant
+```
+
+To make your own, copy `starter.py`. The five things to change are marked 1 to 5.
 
 ## Setup
 
@@ -189,6 +219,7 @@ The video is silent because no audio is included. [`SKILL.md`](SKILL.md) covers 
 SKILL.md                  Instructions the AI follows
 references/
   style-guide.md          Colors, water, effects, camera, acting and checklist
+  castaway-ink.md         How to use the Castaway Ink style, with prompts
   SoovWrld-Blender-Animation-Styles.pdf  Ten named looks with colors and settings
   images/                 1080 x 1920 frames and the expression sheet
 kit/
@@ -199,6 +230,12 @@ kit/
   near.py                 Finds objects too close to the camera
   vo.py, sfx.py, mix.py   Optional voice, sound effects and mixing
   words2.json             Caption timing
+  castaway_ink/           The Castaway Ink style, works on its own
+    starter.py            Copy this for your own scene
+    scenes.py             Three finished scenes and a see-through host
+    ink.py, hero.py       The look, the hero
+    faces.py, props.py    Expressions, creatures and scenery
+    finish.py             Glow, grain and video export
 ```
 
 ## If something goes wrong
@@ -214,6 +251,6 @@ kit/
 ## License and credit
 
 - **Code:** [MIT License](LICENSE). Use it for anything, and keep the license notice with copies of the code.
-- **Characters, world, faces, pictures and the *Ember Tide* story:** [CC BY 4.0](LICENSE-ASSETS.md). You can use, change, share and resell them, including commercially, if you credit **SoovWrld**, link to the license and say if you changed them.
+- **Characters, world, faces, pictures and the *Ember Tide* story:** [CC BY 4.0](LICENSE-ASSETS.md). You can use, change, share and resell them, including commercially, if you credit **SoovWrld**, link to the license and say if you changed them. The SxS Scripting host in Castaway Ink is for practice only, so use your own hero in videos you publish.
 
 Not affiliated with or endorsed by Roblox, Blender, Anthropic, OpenAI or ElevenLabs.
