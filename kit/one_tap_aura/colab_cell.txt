@@ -1,0 +1,6 @@
+# from the kit: colab_cell.txt
+!pip install -q bpy==5.3.1
+!git clone -q --depth 1 \
+  https://github.com/Soovier/soovwrld-ultimate-animation-kit
+%cd soovwrld-ultimate-animation-kit/kit/one_tap_aura
+!python colab_job.py

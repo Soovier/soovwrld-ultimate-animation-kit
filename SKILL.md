@@ -1,6 +1,6 @@
 ---
 name: soovwrld-ultimate-animation-kit
-description: Make cinematic, blocky toy-style 3D story shorts in Blender with ready rigged characters, a night-harbor set, FFT ocean water, volumetric fire, spray, animated cameras, captions and sound. Use this skill whenever someone wants a Blender animation, a Roblox-style or blocky-character short, an anime-faced 3D story, a vertical video for Shorts, TikTok or Reels, giant waves, fireballs or water effects in Blender, a flat hand-drawn or ink-outlined 3D look, a "what if you were stuck there for years" story, or mentions SoovWrld, Soovierr, Ember Tide, Castaway Ink or a Miko-style animation, even if they never say "kit".
+description: Make cinematic, blocky toy-style 3D story shorts in Blender with ready rigged characters, a night-harbor set, FFT ocean water, volumetric fire, spray, animated cameras, captions and sound. Use this skill whenever someone wants a Blender animation, a Roblox-style or blocky-character short, an anime-faced 3D story, a vertical video for Shorts, TikTok or Reels, giant waves, fireballs or water effects in Blender, a flat hand-drawn or ink-outlined 3D look, a "what if you were stuck there for years" story, an "in this server, you never..." or overpowered-hero aura short, rendering Blender on Google Colab, or mentions SoovWrld, Soovierr, Ember Tide, Castaway Ink, One-Tap Aura or a Miko-style animation, even if they never say "kit".
 ---
 
 # SoovWrld Ultimate Animation Kit
@@ -12,6 +12,8 @@ Read [references/style-guide.md](references/style-guide.md) before planning, and
 If the user names a style (Midnight Inkline, Clockwork Cel, Golden Insomnia, Frame Breaker, Candy Colossus, Paper Ticket Pop, Toybox Whiteout, Bloodmoon Raid, Petalfire or Runelight) or wants a different look, read its page in [references/SoovWrld-Blender-Animation-Styles.pdf](references/SoovWrld-Blender-Animation-Styles.pdf) for colors, lens, samples and signature effects. Those films' scenes and code are not in this kit: build the look in a copy of `kit/`, and tell the user what is new work.
 
 If the user names **Castaway Ink**, asks for 3D that looks drawn (flat tones, ink outlines), or wants a "what if you were trapped in ... for ... years" story, read [references/castaway-ink.md](references/castaway-ink.md) and work from `kit/castaway_ink/` instead. That style is complete: look, rigged hero, creatures, sets, three example scenes and `starter.py` to copy. It doesn't use `set.blend`, `film.py` or `post.py`, so the rest of this page doesn't apply to it. Help the user make their own hero, place and story, not a copy of someone else's video.
+
+If the user names **One-Tap Aura**, wants an "in this server, you never..." short, a hero who beats everyone with one lazy move, or wants to render on Google Colab, read [references/one-tap-aura.md](references/one-tap-aura.md) and work from `kit/one_tap_aura/`. That style is complete too: a 33-shot film, four characters, a town, skies, effects, `starter.py` to copy and `colab_job.py` for Colab. It also doesn't use `set.blend`, `film.py` or `post.py`. Show the script and the test pictures and wait for the user's yes before the full render.
 
 ## Set up
 

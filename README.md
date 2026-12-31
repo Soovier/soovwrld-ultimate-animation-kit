@@ -8,7 +8,7 @@
   <a href="references/images/08-parted-sea.jpg"><img src="references/images/08-parted-sea.jpg" width="32%" alt="The ocean split in two, seen from above, with a stony path between the water walls"></a>
 </p>
 
-[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [Castaway Ink](#castaway-ink-new) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
+[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [One-Tap Aura](#one-tap-aura-new) · [Castaway Ink](#castaway-ink) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
 
 ## What this repository does
 
@@ -94,7 +94,38 @@ The [animation styles guide (PDF)](references/SoovWrld-Blender-Animation-Styles.
 
 To use one, name it with your story: *"Make this in the Petalfire style."*
 
-## Castaway Ink (new)
+## One-Tap Aura (new)
+
+**The newest style, with a whole film inside.** A hero who can't be bothered, an army that can, and one key press that breaks the world. Built for "In this server, you never..." shorts, and inspired by the films of [@idlemerchantrng](https://www.tiktok.com/@idlemerchantrng) on TikTok. All models, scenes and code are original, and they aren't involved.
+
+<a href="references/one-tap-aura.md"><img src="references/images/one-tap-aura.jpg" width="100%" alt="Six frames from Never Wake The Scripter and the five steps of its format"></a>
+
+**What you get:** the 61-second film *Never Wake The Scripter* as 33 shots you can change, a hero, a knight, a villager and a titan, a town, three movie skies, a sword the size of a tower, a planet, and a [Google Colab notebook](https://colab.research.google.com/github/Soovier/soovwrld-ultimate-animation-kit/blob/main/kit/one_tap_aura/colab.ipynb) that renders it in your browser.
+
+**Start here:** the [One-Tap Aura guide](references/one-tap-aura.md) explains the format, the prompts, the fixes and a list of mistakes you don't have to make again.
+
+With an AI, name the style and give it four things:
+
+```text
+/soovwrld-ultimate-animation-kit Use the One-Tap Aura style.
+The rule: in this server, you never touch the red lever
+The hero plus one funny object: a sleepy mechanic with a sandwich
+The tiny move: he pulls it with one finger
+The ending: it only turns on the coffee machine
+Show me the script and the test pictures first, and wait for my yes.
+```
+
+Without an AI, open a terminal in `kit/one_tap_aura`:
+
+```text
+pip install bpy==5.3.1
+python starter.py lever 25 8 50 50
+python colab_job.py reel.py s09
+```
+
+The second line makes one small test picture. The third renders a finished shot and needs an NVIDIA card or Colab.
+
+## Castaway Ink
 
 **3D that looks hand-drawn, with everything included.** Two flat tones, a bold ink line on the characters, one color family per scene and one thing that glows. Built for "what if you were stuck there for years" stories, and inspired by the look of Miko's "What If" films ([@MikoIf](https://www.youtube.com/@MikoIf)). All models, scenes and code are original, and Miko isn't involved.
 
@@ -220,6 +251,7 @@ SKILL.md                  Instructions the AI follows
 references/
   style-guide.md          Colors, water, effects, camera, acting and checklist
   castaway-ink.md         How to use the Castaway Ink style, with prompts
+  one-tap-aura.md         How to use the One-Tap Aura style, with prompts and fixes
   SoovWrld-Blender-Animation-Styles.pdf  Ten named looks with colors and settings
   images/                 1080 x 1920 frames and the expression sheet
 kit/
@@ -236,6 +268,14 @@ kit/
     ink.py, hero.py       The look, the hero
     faces.py, props.py    Expressions, creatures and scenery
     finish.py             Glow, grain and video export
+  one_tap_aura/           The One-Tap Aura style, works on its own
+    starter.py            Copy this for your own shot
+    reel.py               The film: 33 shots
+    colab_job.py          Renders many shots at once, on Colab or at home
+    colab.ipynb           The same as a ready notebook
+    look.py, cast.py      Materials and skies, characters
+    world.py, fx.py       Town and desk, petals and effects
+    foes.py               The titan and the sword
 ```
 
 ## If something goes wrong
@@ -243,6 +283,7 @@ kit/
 | Problem | Try this |
 | --- | --- |
 | My changes don't show up | Finished frames are skipped. Use a new output folder name |
+| One-Tap Aura says `No module named bpy` | Run `pip install bpy==5.3.1` with Python 3.13, or use Blender 5.3 as shown in the guide |
 | Rendering is very slow | Look for `RENDER DEVICE` in the output. `CPU` means no supported graphics card was found |
 | It runs out of graphics memory | Close other programs that use the graphics card and run only one render |
 | `post.py` can't open a font | Set `CAPTION_FONT` to the path of any bold `.ttf` file |
@@ -251,6 +292,6 @@ kit/
 ## License and credit
 
 - **Code:** [MIT License](LICENSE). Use it for anything, and keep the license notice with copies of the code.
-- **Characters, world, faces, pictures and the *Ember Tide* story:** [CC BY 4.0](LICENSE-ASSETS.md). You can use, change, share and resell them, including commercially, if you credit **SoovWrld**, link to the license and say if you changed them. The SxS Scripting host in Castaway Ink is for practice only, so use your own hero in videos you publish.
+- **Characters, world, faces, pictures and the *Ember Tide* story:** [CC BY 4.0](LICENSE-ASSETS.md). You can use, change, share and resell them, including commercially, if you credit **SoovWrld**, link to the license and say if you changed them. The SxS Scripting host in Castaway Ink and One-Tap Aura is for practice only, so use your own hero in videos you publish.
 
 Not affiliated with or endorsed by Roblox, Blender, Anthropic, OpenAI or ElevenLabs.
