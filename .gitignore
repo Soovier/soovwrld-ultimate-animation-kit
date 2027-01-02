@@ -1,0 +1,5 @@
+# what the kit makes on your computer
+out/
+__pycache__/
+*.pyc
+.DS_Store
