@@ -8,7 +8,7 @@
   <a href="references/images/08-parted-sea.jpg"><img src="references/images/08-parted-sea.jpg" width="32%" alt="The ocean split in two, seen from above, with a stony path between the water walls"></a>
 </p>
 
-[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [One-Tap Aura](#one-tap-aura-new) · [Castaway Ink](#castaway-ink) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
+[What this is](#what-this-repository-does) · [What a skill is](#what-the-skill-is) · [Gallery](#what-it-makes) · [Styles](#ten-animation-styles) · [Roblox Story](#roblox-story-new) · [One-Tap Aura](#one-tap-aura-new) · [Castaway Ink](#castaway-ink) · [Setup](#setup) · [Claude](#use-it-with-claude) · [ChatGPT](#use-it-with-chatgpt) · [Without an AI](#use-it-without-an-ai) · [Help](#if-something-goes-wrong)
 
 ## What this repository does
 
@@ -93,6 +93,34 @@ The [animation styles guide (PDF)](references/SoovWrld-Blender-Animation-Styles.
 **What's in this repository:** the guide describes the looks. The scenes and code of these ten films aren't included, so you or your AI build a look on top of the *Ember Tide* kit. Nine of the films grew from *Ember Tide*. Midnight Inkline was made with a separate Blender setup, so it takes the most new work.
 
 To use one, name it with your story: *"Make this in the Petalfire style."*
+
+## Roblox Story (new)
+
+**One sentence that can't be true becomes a whole story film.** Two couriers, a last stop, a gate that only closes from the inside, and a final line that sends you back to the first second. Built for Roblox-style story shorts, and inspired by the videos of Tsumazi ([@stickman.deadzone](https://www.instagram.com/stickman.deadzone)) on Instagram. The story, models, scenes, voices, music and code are original, and Tsumazi isn't involved.
+
+<a href="https://github.com/Soovier/soovwrld-ultimate-animation-kit/tree/roblox-story"><img src="references/images/roblox-story.jpg" width="100%" alt="Six frames from Return to Sender: a courier on a pier at night, his partner under flying letters, a glowing paper bird, a letter to Lark, a red gate and a giant made of paper"></a>
+
+**What you get:** the 101-second film *Return to Sender* with all 45 shots, voices, music and sounds, a 16-second starter film to copy, one guide page for every step, and a [Google Colab notebook](https://colab.research.google.com/github/Soovier/soovwrld-ultimate-animation-kit/blob/roblox-story/colab/Render_on_Colab.ipynb) for computers without a strong graphics card.
+
+**Start here:** it's a skill of its own and lives on the branch [`roblox-story`](https://github.com/Soovier/soovwrld-ultimate-animation-kit/tree/roblox-story), so this kit stays small enough to upload to Claude. The [video tutorial](https://youtu.be/3tahJLVlBF8) shows all seven steps. Claude Code on Mac or Linux:
+
+```text
+git clone --depth 1 -b roblox-story https://github.com/Soovier/soovwrld-ultimate-animation-kit ~/.claude/skills/roblox-story
+```
+
+On Windows, or without git, [download roblox-story.zip](https://github.com/Soovier/soovwrld-ultimate-animation-kit/raw/roblox-story-zip/roblox-story.zip), unzip it and put the `roblox-story` folder into `C:\Users\YOUR-NAME\.claude\skills` (Mac or Linux: `~/.claude/skills`).
+
+Then type `/roblox-story` and give it five things:
+
+```text
+/roblox-story
+Hero and job: a night guard who is afraid of the dark
+Can't be true: every night, the moon calls me
+The object: an old phone with no cable
+The joke that hurts later: I always let it ring three times
+The secret of the ending: (yours)
+Show me the script first, and wait for my yes.
+```
 
 ## One-Tap Aura (new)
 
